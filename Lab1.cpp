@@ -3,5 +3,5 @@ using namespace std;
 
 int main(){
     cout<<"Hello World"<<endl;
-    cout<<"Hello"<<endl;
+    cout<<"This is my first project"<<endl;
 }
